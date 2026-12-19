@@ -1,0 +1,45 @@
+# 数据与产物
+*.db
+*.db.bak*
+*.db.before-restore
+*.sqlite
+*.sqlite-journal
+*.db-wal
+*.db-shm
+
+# 编译产物
+*.exe
+*.dll
+*.so
+*.dylib
+buildtest*
+team-query*
+
+# 日志与临时输出
+*.log
+out.txt
+err.txt
+o*.txt
+e*.txt
+
+# 抓包样本与原始报文（绝不上传）
+*_payload.json
+testdata/
+*.pcap
+*.pcapng
+
+# 运行时状态
+window_state.json
+
+# 前端
+node_modules/
+dist/
+dist-original/
+.vite/
+*.local
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
