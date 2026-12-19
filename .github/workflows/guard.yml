@@ -1,0 +1,20 @@
+name: guard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  no-data-no-secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 扫描仓库（禁止数据文件 / 真实 IP / 邮箱 / 密钥）
+        run: python scripts/scan_repo.py
